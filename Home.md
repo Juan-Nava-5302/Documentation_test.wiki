@@ -24,6 +24,6 @@ Welcome to the writing-samples-2 wiki!
 
 <div align="left">
      <a href="https://www.youtube.com/watch?v=MzWmORWLj8w&t=76s">
-                 <img src= "">
-</>
-</>
+             <img src= "https://github.com/Juan-Nava-5302/Documentation_test/blob/master/submagic_thumbnail_1280x720.jpg" style = "width:100%;">
+     </a>
+</div>
