@@ -1,9 +1,6 @@
 # LOL
-## omega
-### lol
-aswd
-lol #### 4 
-#### 5
-##### 6
-###### 7
-####### 0
+## tabla
+# lol
+Col1|Col2|Col3
+-----|----|----
+jj | jj | jj 
